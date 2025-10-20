@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="pl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Prezentacja Vadym Naumenko & Arsen Reznikov — Sławosz Uznański-Wiśniewski</title>
+  <style>
+    /* Kosmiczny motyw: ciemne tło, gwiazdy, karty */
+    :root{
+      --bg:#030318; --card:#071033; --muted:#9fb6c6; --accent:#6ee7b7;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Segoe UI,Roboto,Arial;background:
+      radial-gradient(ellipse at 20% 10%, rgba(62,88,160,0.12) 0%, transparent 20%),
+      radial-gradient(ellipse at 80% 80%, rgba(120,40,160,0.06) 0%, transparent 18%),
+      linear-gradient(180deg,#020318 0%, #040624 100%);color:#e9f6ff}
+    header{padding:28px 20px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{width:56px;height:56px;border-radius:12px;background:linear-gradient(135deg,#1f3b70,#3a2b6b);display:flex;align-items:center;justify-content:center;font-weight:700;color:#fff}
+    h1{font-size:1.4rem;margin:0}
+    nav{display:flex;gap:8px;flex-wrap:wrap}
+    a.btn{color:var(--accent);text-decoration:none;padding:8px 12px;border-radius:10px;border:1px solid rgba(110,231,183,0.12);font-weight:600}
+    main{max-width:1000px;margin:6px auto;padding:18px;display:grid;gap:16px}
+    .hero{background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);padding:20px;border-radius:14px;border:1px solid rgba(255,255,255,0.03);display:flex;gap:18px;align-items:center}
+    .hero .text{flex:1}
+    .hero p{color:var(--muted);margin:8px 0}
+    .gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+    .card{background:var(--card);padding:14px;border-radius:12px;border:1px solid rgba(255,255,255,0.03)}
+    .card h2{margin:0 0 8px 0}
+    .card p{color:var(--muted);margin:6px 0}
+    .imgwrap{width:100%;height:200px;border-radius:10px;overflow:hidden;background:#000;display:flex;align-items:center;justify-content:center}
+    .imgwrap img{width:100%;height:100%;object-fit:cover;display:block}
+    footer{max-width:1000px;margin:0 auto 40px auto;padding:10px;color:var(--muted);font-size:0.9rem}
+    .tag{display:inline-block;padding:6px 8px;border-radius:999px;border:1px solid rgba(255,255,255,0.04);color:var(--muted);font-size:0.85rem;margin-right:6px}
+    /* little star field */
+    .stars{position:fixed;left:0;top:0;right:0;bottom:0;pointer-events:none;background-image:
+      radial-gradient(1px 1px at 10% 20%, rgba(255,255,255,0.06), transparent 0%),
+      radial-gradient(1px 1px at 30% 70%, rgba(255,255,255,0.04), transparent 0%),
+      radial-gradient(1px 1px at 80% 40%, rgba(255,255,255,0.05), transparent 0%);
+      opacity:0.9;mix-blend-mode:screen;z-index:0}
+    @media (max-width:720px){
+      header{flex-direction:column;align-items:flex-start}
+      .imgwrap{height:160px}
+    }
+  </style>
+</head>
+<body>
+  <div class="stars" aria-hidden="true"></div>
+
+  <header>
+    <div class="brand">
+      <div class="logo">PV</div>
+      <div>
+        <h1>Prezentacja Vadym Naumenko & Arsen Reznikov</h1>
+        <div style="color:var(--muted)">Eksperymenty Sławosza Uznańskiego-Wiśniewskiego na ISS (Axiom-4 / IGNIS)</div>
+      </div>
+    </div>
+
+    <nav>
+      <a class="btn" href="#o-misji">O misji</a>
+      <a class="btn" href="#eksperymenty">Eksperymenty</a>
+      <a class="btn" href="#galeria">Galeria</a>
+      <a class="btn" href="#kontakt">Źródła</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero card" id="o-misji">
+      <div class="text">
+        <h2>Krótko o misji IGNIS (Axiom-4)</h2>
+        <p>Misja Axiom-4 (IGNIS) wysłała dr. inż. Sławosza Uznańskiego-Wiśniewskiego na Międzynarodową Stację Kosmiczną, gdzie przeprowadził polski zestaw eksperymentów medycznych, materiałowych oraz edukacyjnych w warunkach mikrograwitacji.</p>
+        <div style="margin-top:8px">
+          <span class="tag">Axiom-4</span><span class="tag">IGNIS</span><span class="tag">ISS</span>
+        </div>
+      </div>
+      <div style="width:320px">
+        <div class="imgwrap">
+          <img src="images/img1.jpg" alt="Sławosz Uznański-Wiśniewski na ISS (zdjęcie 1)">
+        </div>
+      </div>
+    </section>
+
+    <section id="eksperymenty" class="card">
+      <h2>Wybrane eksperymenty (polskie)</h2>
+      <p>Podczas pobytu na ISS Sławosz przeprowadził 13 eksperymentów z Polski — poniżej wybrane obszary i krótkie opisy.</p>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px">
+        <div style="background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);padding:12px;border-radius:10px">
+          <strong>Biologia</strong>
+          <p class="small">Badania mikrobiomu jelitowego i wpływu mikrograwitacji na skład bakterii.</p>
+        </div>
+        <div style="background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);padding:12px;border-radius:10px">
+          <strong>Immunologia</strong>
+          <p class="small">Multi-omics układu odpornościowego w warunkach kosmicznych.</p>
+        </div>
+        <div style="background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);padding:12px;border-radius:10px">
+          <strong>Materiały</strong>
+          <p class="small">Testy czujników i materiałów (np. MXene) przeznaczonych do elektroniki kosmicznej.</p>
+        </div>
+        <div style="background:linear-gradient(180deg,rgba(255,255,255,0.01),transparent);padding:12px;border-radius:10px">
+          <strong>Neurotechnologia</strong>
+          <p class="small">Eksperymenty z BCI — interfejsy mózg-komputer w orbicie.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="galeria" class="card">
+      <h2>Galeria — zdjęcia z misji</h2>
+      <p class="small">Proszę: чтобы изображения отображались, скачай файлы (список — ниже) и помести в папку <code>images/</code> рядом с этим файлом.</p>
+      <div class="gallery">
+        <div class="card">
+          <div class="imgwrap"><img src="images/img1.jpg" alt="Sławosz na ISS — 1"></div>
+          <h3>Sławosz w module Columbus</h3>
+          <p class="small">Zdjęcie z wnętrza modułu laboratoryjnego — pokaz sprzętu badawczego.</p>
+        </div>
+
+        <div class="card">
+          <div class="imgwrap"><img src="images/img2.jpg" alt="Sławosz w Cupola"></div>
+          <h3>Widok z Cupoli</h3>
+          <p class="small">Autorskie ujęcie Ziemi wykonane podczas misji (fot. SUW / Axiom / ESA).</p>
+        </div>
+
+        <div class="card">
+          <div class="imgwrap"><img src="images/img3.jpg" alt="Ceremonia na ISS"></div>
+          <h3>Ceremonia i zespół misji</h3>
+          <p class="small">Zdjęcie grupowe załogi Axiom-4 na ISS.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="card">
+      <h2>Źródła i prawa do zdjęć</h2>
+      <ul>
+        <li>Materiały i komunikaty: ESA (European Space Agency). (strona misji IGNIS / profile) — oficjalne informacje i zdjęcia. </li>
+        <li>Profil Axiom Space — media i zdjęcia załogi Ax-4.</li>
+        <li>Wikimedia Commons / NASA — zdjęcia misji dostępne z przypisaniem; przed użyciem w celach komercyjnych sprawdź licencję konkretnego pliku.</li>
+      </ul>
+
+      <p class="small">Linki do przykładowych stron (do pobrania zdjęć):</p>
+      <ol>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Axiom_Mission_4_Mission_S%C5%82awosz_Uzna%C5%84ski-Wi%C5%9Bniewski_(iss073e0251660).jpg" target="_blank" rel="noopener">Wikimedia: Axiom_Mission_4_Mission_Sławosz (foto w module Columbus)</a></li>
+        <li><a href="https://blogs.esa.int/exploration/mid-mission-update-slawoszs-first-week-on-the-space-station/" target="_blank" rel="noopener">ESA – mid-mission update (galeria)</a></li>
+        <li><a href="https://www.axiomspace.com/astronaut/slawosz-uznanski" target="_blank" rel="noopener">Axiom Space — profil</a></li>
+      </ol>
+    </section>
+
+  </main>
+
+  <footer>
+    <div style="max-width:1000px;margin:0 auto;display:flex;justify-content:space-between;align-items:center">
+      <div>© Prezentacja Vadym Naumenko & Arsen Reznikov — treść w języku polskim</div>
+      <div style="color:var(--muted)">Źródła: ESA, Axiom Space, Wikimedia Commons</div>
+    </div>
+  </footer>
+</body>
+</html>
